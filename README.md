@@ -1,6 +1,5 @@
 ![MasterHead](https://static.vecteezy.com/system/resources/previews/022/217/275/non_2x/background-banner-colorful-bright-orange-gradation-vector.jpg)
 <h1 align="center">Hi 👋, I'm Medine Türk</h1>
-<h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
 
